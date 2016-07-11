@@ -13,7 +13,7 @@ Bye!
 ## **To do list:**
 
 **Next Steps**
-- I need to reorganize the networking class, because.. you know, to ping the server is usefu,l but for more complex thing i have to re-engineering that.
+- I need to reorganize the networking class, actualy his best is to ping the server but for more complex thing i have to re-engineering that.
 
 - I want a character in the game after the login! For now the user cannot choose his Avatar, actually I want that 2 players can see each other in the world game. I don't want to
 waste time on graphics, the player well be 2 cubes o something similar
